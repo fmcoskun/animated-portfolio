@@ -119,6 +119,13 @@ body {
 
 /* ---------- Hero ---------- */
 
+/* Registered as a number so that it can be animated with a transition. */
+@property --glow {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+
 .hero {
   display: flex;
   justify-content: space-between;
@@ -187,6 +194,7 @@ body {
 
 .hero-grid {
   display: grid;
+  cursor: pointer;
   grid-template-columns: repeat(10, var(--cell));
   /* Squares swing outside the grid while animating. */
   margin: calc(var(--cell) * 1.5);
@@ -195,10 +203,18 @@ body {
 .hero-grid .element {
   width: var(--cell);
   height: var(--cell);
-  /* --glow (0 to 1) is set by script.js for squares near the mouse. */
-  background: color-mix(in srgb, var(--color-accent) calc(var(--glow, 0) * 100%), var(--color-text));
-  scale: calc(0.75 + 0.35 * var(--glow, 0));
-  transition: scale 0.3s ease-out, background-color 0.3s ease-out;
+  /*
+   * Set by script.js for each square, all from 0 to 1:
+   * --glow near the mouse, --ripple after a click, --lit and --dim for patterns.
+   * --x and --y move a square during the opening scene.
+   */
+  --active: max(var(--glow), var(--ripple, 0));
+  --color: color-mix(in srgb,
+      var(--color-accent) calc(max(var(--active), var(--lit, 0)) * 100%), var(--color-text));
+  background: color-mix(in srgb, transparent calc(var(--dim, 0) * 55%), var(--color));
+  translate: var(--x, 0) var(--y, 0);
+  scale: calc(0.75 + 0.35 * var(--active) + 0.2 * var(--lit, 0) - 0.5 * var(--dim, 0));
+  transition: --glow 0.3s ease-out;
 }
 
 .animation-toggle {

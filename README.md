@@ -10,6 +10,7 @@ Built with plain HTML, CSS and JavaScript, with no build step.
 ## Features
 
 - 10 x 10 grid animated with [Anime.js](https://animejs.com/) that also reacts to the mouse
+- The grid turns into pixel patterns (AI, code, data, servers) and ripples on click or tap
 - Sections and project cards that appear on scroll
 - Responsive layout with a mobile menu, from 320px up
 - Pause button for the animation and support for `prefers-reduced-motion`
