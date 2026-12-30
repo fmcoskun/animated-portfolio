@@ -1,0 +1,3 @@
+# Highlight JavaScript in the GitHub language statistics.
+*.html linguist-detectable=false
+*.css linguist-detectable=false
