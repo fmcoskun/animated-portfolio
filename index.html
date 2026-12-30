@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fatih Murat Coşkun | IT Manager &amp; AI Automation</title>
+  <meta name="description" content="IT Manager with 10+ years of experience, building AI-powered automation, data analysis tools and reliable IT infrastructure.">
+  <meta name="theme-color" content="#222222">
+  <link rel="canonical" href="https://fmcoskun.github.io/animated-portfolio/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fmcoskun.github.io/animated-portfolio/">
+  <meta property="og:title" content="Fatih Murat Coşkun | IT Manager &amp; AI Automation">
+  <meta property="og:description" content="IT Manager with 10+ years of experience, building AI-powered automation, data analysis tools and reliable IT infrastructure.">
+  <meta property="og:image" content="https://fmcoskun.github.io/animated-portfolio/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portfolio home page with an animated grid of squares">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif+Telugu:wght@500;700&family=Poppins:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"
+    integrity="sha512-z4OUqw38qNLpn1libAN9BsoDx6nbNFio5lA6CuTp9NlK83b89hgyCVq+N5FdBJptINztxn1Z3SaKSKUS5UP60Q=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a href="#home" class="logo">FMCOSKUN</a>
+    <button type="button" class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#home" class="active" aria-current="location">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="hero-intro">Hi, I'm Fatih Murat Coşkun</p>
+        <h1>IT Manager building <b><span class="nowrap">AI-powered</span> automation</b></h1>
+        <p>I manage IT infrastructure, systems and databases, and build practical tools that
+          save teams time and turn data into actionable reports.</p>
+        <a href="#work" class="btn">View My Work</a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <button type="button" class="animation-toggle" hidden>Pause animation</button>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2>About</h2>
+      <div class="about">
+        <div class="about-text">
+          <p>I'm an IT Manager based in Aksaray, Türkiye, with 10+ years of experience in information
+            technology and a background in computer programming.</p>
+          <p>I use AI tools to automate processes, speed up development and turn data into reports.
+            My focus is building practical, reliable and efficient solutions.</p>
+          <h3>Education</h3>
+          <ul class="education">
+            <li><strong>Istanbul University</strong> Computer Programming, Associate Degree</li>
+            <li><strong>Anadolu University</strong> Faculty of Business Administration</li>
+          </ul>
+        </div>
+        <dl class="services">
+          <dt>AI-Powered Process Automation</dt>
+          <dd>Automating repetitive IT and business workflows with AI.</dd>
+          <dt>AI-Assisted Development</dt>
+          <dd>Building scripts and applications with Claude Code, Copilot and ChatGPT.</dd>
+          <dt>Data Analysis &amp; Reporting</dt>
+          <dd>Turning data into insights with SQL, Python and AI.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <h2>Work</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Ops Knowledge Hub</h3>
+          <p>Secure multi-agent company knowledge base with department-scoped AI agents, row-level security, hybrid search and cited answers.</p>
+          <ul class="tags">
+            <li>Supabase</li>
+            <li>pgvector</li>
+            <li>n8n</li>
+            <li>Claude / Gemini</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/fmcoskun/ops-knowledge-hub" aria-label="Ops Knowledge Hub source code on GitHub">GitHub</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Excel Insight Agent</h3>
+          <p>AI data analyst for Excel and CSV files. Ask questions in plain English and get answers, tables and charts from sandboxed Pandas code.</p>
+          <ul class="tags">
+            <li>Python</li>
+            <li>Pandas</li>
+            <li>Streamlit</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/fmcoskun/excel-insight-agent" aria-label="Excel Insight Agent source code on GitHub">GitHub</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Small Office NAS Lab</h3>
+          <p>Ubuntu NAS built with Ansible and broken on purpose: 14 failure scenarios tested, with logs.</p>
+          <ul class="tags">
+            <li>Ansible</li>
+            <li>Samba</li>
+            <li>Btrfs</li>
+            <li>restic</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/fmcoskun/small-office-nas-lab" aria-label="Small Office NAS Lab source code on GitHub">GitHub</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>ATC Radar Simulator</h3>
+          <p>Browser-based air traffic control simulator around Istanbul Airport, with conflict detection, resolution advisories and a training mode.</p>
+          <ul class="tags">
+            <li>JavaScript</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/fmcoskun/atc-radar-sim" aria-label="ATC Radar Simulator source code on GitHub">GitHub</a>
+            <a href="https://fmcoskun.github.io/atc-radar-sim/" aria-label="ATC Radar Simulator live demo">Live Demo</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Modern Hospital Website</h3>
+          <p>Demo website for a fictional private hospital: doctor search, simulated appointment booking and an interactive 3D campus map.</p>
+          <ul class="tags">
+            <li>Next.js</li>
+            <li>TypeScript</li>
+            <li>Tailwind CSS</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/fmcoskun/Modern-Hospital-Website" aria-label="Modern Hospital Website source code on GitHub">GitHub</a>
+            <a href="https://modern-hospital-website-one.vercel.app/" aria-label="Modern Hospital Website live demo">Live Demo</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Crystal Sphere Showcase</h3>
+          <p>Interactive liquid-glass sphere with real-time refraction and caustics, adaptive quality tiers and a CSS fallback.</p>
+          <ul class="tags">
+            <li>React</li>
+            <li>Three.js</li>
+            <li>TypeScript</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/fmcoskun/crystal-sphere-showcase" aria-label="Crystal Sphere Showcase source code on GitHub">GitHub</a>
+            <a href="https://fmcoskun.github.io/crystal-sphere-showcase/" aria-label="Crystal Sphere Showcase live demo">Live Demo</a>
+          </div>
+        </article>
+      </div>
+      <a href="https://github.com/fmcoskun?tab=repositories" class="btn">All Projects on GitHub</a>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p>Have a project or a question? Email is the best way to reach me.</p>
+      <ul class="contact-links">
+        <li><span>Email</span> <a href="mailto:tatariamurat@gmail.com">tatariamurat@gmail.com</a></li>
+        <li><span>GitHub</span> <a href="https://github.com/fmcoskun">github.com/fmcoskun</a></li>
+        <li><span>LinkedIn</span> <a href="https://www.linkedin.com/in/fmcoskun/">linkedin.com/in/fmcoskun</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Fatih Murat Coşkun</p>
+  </footer>
+
+</body>
+
+</html>
